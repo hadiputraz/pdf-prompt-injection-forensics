@@ -1,0 +1,10 @@
+# Source material and raw extracts may contain sensitive information
+*.pdf
+extracted.txt
+forensic_results.txt
+*.ovpn
+.env
+__pycache__/
+*.pyc
+.venv/
+evidence/raw/
